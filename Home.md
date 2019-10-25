@@ -23,11 +23,11 @@ Quotation marks are necessary if there are spaces or special characters in the a
 
 The jar signature has the form
 ```
-     java -jar java.jar -u "Username" -p "Password" -guid "GUID" -path "C:\DesiredPath"
+     java -jar PAIReportDownloader.jar -u "Username" -p "Password" -guid "GUID" -path "C:\DesiredPath"
 ```
 or
 ```
-     java -jar java.jar -u "Username" -p "Password" -guid "GUID" -o
+     java -jar PAIReportDownloader.jar -u "Username" -p "Password" -guid "GUID" -o
 ```
 
 ### Interactive mode
@@ -35,11 +35,11 @@ An alternative to the standard execution, a user can give it the interactive mod
 
 You can either enter user credentials and the interactive mode flag
 ```
-     java -jar java.jar -u "Username" -p "Password" -i
+     java -jar PAIReportDownloader.jar -u "Username" -p "Password" -i
 ```
 or you can use just the interactive mode flag and you will be prompted for your credentials
 ```
-     java -jar java.jar -i
+     java -jar PAIReportDownloader.jar -i
 ```
 
 Once in interactive mode there are prompts for all the actions available.
