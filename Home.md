@@ -41,3 +41,5 @@ or you can use just the interactive mode flag and you will be prompted for your 
 ```
      java -jar java.jar -i
 ```
+
+Once in interactive mode there are prompts for all the actions available.
