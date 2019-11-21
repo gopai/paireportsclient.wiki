@@ -43,5 +43,6 @@ or you can use just the interactive mode flag and you will be prompted for your 
 ```
 
 Once in interactive mode there are prompts for all the actions available.
+
 The available actions follow this flow chart
 ![](https://github.com/gopai/paireportsclient/blob/master/PAIReportDownloader_InteractiveModeFlowChart%20(1).png)
